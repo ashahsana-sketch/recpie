@@ -1,0 +1,425 @@
+* {
+    @media (max-width: 768px) {
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            margin: var(--spacing-lg) 0; ;
+            /* padding: var(--spacing-base) ; */
+        }
+    }
+    h1 {
+        color: var(--primary-color);
+        text-align: center;
+        font-size: var(--font-xl);
+        font-weight: bold;
+        border-block: 2px solid var(--primary-color);
+        padding: 10px 0;
+        position:sticky
+    }
+    h2 {
+        color: var(--gray);
+        background:radial-gradient(circle at top left, var(--white), var(--kitchen-color));
+        padding: 10px;
+        border-radius: var(--radius-sm);
+        
+    }   
+    h3 {
+        color: var(--secondary-color);
+        background: radial-gradient(circle at top left, var(--white), var(--gray));
+    }
+    h4
+    {
+        font-weight: bold; 
+    color: rgb(46, 4, 4)}
+}
+ul,ol,p
+    {
+    font-size: 1.1em;
+    color: var(--secondary-color);
+    background: var(--secondary-border-color);
+    padding: 25px 50px;
+    border-radius: 10px;
+    box-shadow: hsl(71, 40%, 31%) 0 4px 6px rgba(0,0,0,0.05);
+    text-align: justify;
+    }
+body 
+    {
+    line-height: 1.6;
+    /* max-width: 800px;  */
+    padding: var(--spacing-lg);
+    }
+img {
+    float: left;
+    width: 100px;
+    height: auto;
+    margin-right: 10px;
+}
+ button {
+    background-color: hsl(70, 30%, 80%);
+    border-radius: 5px;
+    cursor: pointer;
+ }
+/* Navigation */
+nav {
+    display: flex;
+    margin: 20px 0;
+    gap: var(--spacing-base);
+    justify-content: center;
+   
+}
+nav a {
+    text-decoration: none;
+    padding: 10px 5%;
+    background-color:#076f81;
+    color: white;
+    border-radius: var(--radius-md);
+
+}
+:is(a:hover, a:focus, a:active, a:focus-visible) {
+    background-color: oklch(170% 40 32.);
+    transition: var(--transition-slow);     
+}   
+form {
+    width: 25%;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+nav a:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px;
+}
+nav a:active {
+    background-color: var(--secondary-color);
+    transform: scale(0.95);
+    transition: var(--transition-fast);
+} 
+/* Navigation end here */
+aside {
+    flex: 1;
+    background: #ccc;
+    padding: 20px;
+}
+/* span css here */
+/* span
+    { 
+        padding: 5px 10px ;
+        background-color:var(--background-color);
+        color: red;
+        border-radius: 5px;
+        border: 1px solid var(--border-color);
+    font-size: 0.9em;
+    } */
+    label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+:root {
+
+  /* ===== COLORS ===== */
+  --primary-color: purple;
+  --secondary-color: darkgreen;
+  --primary-border-color: #902609;
+  --secondary-border-color: #a1cfcf;
+  --background-color: #cbe2ea;
+  --text-color: lch(50% 30 300);
+  --white: #ffffff;
+  --gray: #0f0e0e;  
+  --kitchen-color: #fc0b0b;
+  --button-color:oklch(60% 30 300);
+
+
+  /* ===== SPACING ===== */
+  --spacing-xs: 5px;
+  --spacing-sm: 10px;
+  --spacing-base: 20px;
+  --spacing-lg: 30px;
+  --spacing-xl: 50px;
+
+  /* ===== FONT SIZES ===== */
+  --font-sm: 14px;
+  --font-base: 16px;
+  --font-md: 20px;
+  --font-lg: 28px;
+  --font-xl: 40px;
+
+  /* ===== FONT FAMILY ===== */
+  --font-main: Arial, sans-serif;
+  --font-heading: Georgia, serif;
+
+  /* ===== BORDER RADIUS ===== */
+  --radius-sm: 5px;
+  --radius-md: 10px;
+  --radius-lg: 20px;
+
+  /* ===== SHADOWS ===== */
+  --shadow-light: 0 2px 5px rgba(0,0,0,0.1);
+  --shadow-medium: 0 4px 10px rgba(0,0,0,0.2);
+
+  /* ===== TRANSITIONS ===== */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.4s ease;
+
+  /* ===== GRID ===== */
+  --grid-gap: 15px;
+  --container-width: 1200px;
+  /* ===== padding ===== */
+  --padding-sm: 10px;
+  --padding-md: 20px;
+}
+/*=====================main header starts here==================== */
+  .main_header 
+  {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background:#86e08d;
+    border-block: 3px solid var(--primary-color);
+    padding: calc(var(--spacing-base) * 3) var(--spacing-lg);
+    margin: calc(var(--spacing-lg) * 2), auto;
+    margin-bottom: 20px;
+     border-radius: var(--radius-md);
+}
+/*======================================
+Flex card responsive design starts here 
+========================================*/ 
+.card_responsive_parents
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: var(--grid-gap);
+    padding: var(--spacing-lg);
+    background-color: #86e08d;
+    border-radius: var(--radius-md);
+    border: 2px solid var(--primary-border-color);
+    margin: calc(var(--spacing-lg) * 2), auto;
+    align-items: stretch;
+}
+  .card_responsive {
+    display: block;
+    padding: var(--spacing-lg);
+    gap: var(--grid-gap);
+    align-items: center;
+    background-color: #3004f3;
+       img {
+        width: 100%;
+        margin-bottom: var(--spacing-base);
+        }
+    p  {
+        display: block;
+        height: anchor-size(90%);
+        margin-top: var(--spacing-base);
+        }
+     }
+
+/* ==========================
+flexbox card and grid in the grid container
+================================ */
+
+  .grid_container
+ {
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(min(300px, 100%), 1fr)); /* 3:1 ratio for main content and sidebar */
+ 
+     padding: var(--spacing-lg);
+    /* margin: var(--spacing-lg); */
+    border: 2px solid var(--primary-border-color);
+    background-color: #86e08d;
+    border-radius: var(--radius-md);
+    gap: var(--grid-gap);
+    margin: calc(var(--spacing-lg) * 2), auto;
+    
+    @media (max-width: 768px) {
+  .grid_container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .grid_container {
+    grid-template-columns: 1fr;
+  }
+}
+        
+}
+
+.flex_card 
+{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    height: 100%;
+    background-color: #b7aaa6;
+    color: var(--text-color);
+    border: 1px solid var(--primary-border-color);
+    margin-bottom: calc(var(--spacing-base) * 2);
+    align-self: center;
+    gap: calc(var(--spacing-base) * 2); /* gap sets the space between flex and grid items */
+    vertical-align: center;
+        img {
+            float: left;
+        }
+        p {
+        background: transparent ;
+        /* flex:grow: 1; allows text to grow and fill available space */
+        }
+        /* @media screen (clamp-width: 768px){ */
+  .grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+/* Mobile */
+/* @media screen (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+} */
+
+}
+/* ===========flexbox card in the grid ends here======= */ 
+
+/*===============================
+Grid within grid layout starts here
+================================== */
+ .grid_parent {
+  display:grid;
+  grid-template-columns: repeat(1  , 1fr);
+  gap: var(--grid-gap);
+  border-radius: 12px; 
+  background-color: #86e08d;
+} 
+.grid_child {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column layout */
+    float: left;
+     background-color: #b7aaa6;
+    img {
+        float: center;
+        width: 100px;
+        height: auto;
+    }
+    p {
+        background: transparent ;
+         /* flex-shrink: 1; allows text to grow and fill available space */
+        }
+}
+/* CSS for buttons in the main recipe section */
+.btn[data-type="oklch"] {
+    background-color: oklch(70% 30 00);
+    transition: var(--transition-slow);
+}
+.btn[data-state="hover"]:hover {
+    background-color: contrast-color(var(--primary-color));
+}
+.btn[data-type="default"] {
+    background-color: color-mix(in oklch, var(--button-color) 80%, white);
+}
+.btn[data-type="hsl"] {
+    background-color: hsl(400, 30%, 80%);
+}
+.btn[data-type="relative"] {
+    background-color: color-mix(in oklch, var(--button-color) 80%, white);
+    transition: var(--transition-slow);
+}
+
+/* for subsection of the main recpie section */
+.section-title 
+    {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #7b1fa2;
+    margin-top: 30px;
+    } 
+.logo {
+  width: 60px;
+  height: auto;
+  margin-right: 12px;
+}
+/* =============Start:Review section======== */
+.review-box{
+    display: flex;
+    flex-direction: column;
+    flex-shrink:1 ;
+    margin: 20px;
+    border: 2px solid var(--secondary-border-color); 
+    border-radius: 12px; 
+    color: rgb(1, 5, 8); 
+    padding: 15px;}
+
+@media (max-width: 480px) 
+     { .review-box {
+            flex-direction:row;
+        }
+    }
+/* =============End:Review section======== */
+
+/* small images in the gallery section of the main recipe page */
+.gallery-image
+    {
+        display: flex;
+        flex-direction: row;
+    width: var(--container-width);
+    height: auto;
+   }
+/* ==========================
+main image Css for the main recipe page 
+=====================================*/
+.main-image 
+    {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        margin-top: 20px; 
+    } 
+/* ===============================
+footer container in main recipe section 
+=====================================*/
+
+.footer-container {
+  align-items: left;
+  padding: 20px;    
+background-color: #86e08d;   
+ overflow: hidden;
+  border: 2px solid var(--primary-border-color);
+}
+/* .container_for_recepie {
+  display: flex;
+  color : black;
+  align-items: left;
+  padding: 5px;    
+background-color: #b09c96;   
+ overflow: hidden;
+  border: 2px solid var(--primary-border-color) ;
+  overflow: hidden;
+} */
+
+/* .box-recpie{
+    border: 2px solid var(--primary-border-color);
+  margin: 2px;
+object-fit: cover;
+    } */
+/* =====================
+video display CSS for about page
+====================== */
+.video-box {
+  float: left;
+  margin-right: 20px;
+    video {
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+    }
+}
+/* 
+.content {
+  overflow: hidden;
+} */
+/* here is viseo CSS end */
+/* 
+for form submission */
+
